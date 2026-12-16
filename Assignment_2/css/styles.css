@@ -1,0 +1,57 @@
+﻿body {
+    background-color: rgb(72, 116, 156);
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    color: rgb(37, 43, 97);
+}
+
+form {
+    display: flex;
+    gap: 16px;
+}
+
+fieldset {
+    flex: 1 1 360px;
+    padding: 12px 16px 16px;
+    box-sizing: border-box;
+}
+
+#buttondiv {
+    margin-top: 12px;
+    align-items: center;
+}
+
+#result {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+
+    #result span {
+        display: block;
+        margin-top: 15px;
+        margin-bottom: 15px;
+        font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+        color: rgb(72, 116, 156);
+    }
+
+    #result div {
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* Centers items horizontally */
+        justify-content: center; /* Centers items vertically (if the div has a height) */
+        text-align: center; /* Centers multi-line text inside elements */
+    }
+
+#result {
+    background-color: rgb(212, 176, 157);
+}
+
+input {
+    background-color: rgb(153, 152, 151);
+    border: double;
+}

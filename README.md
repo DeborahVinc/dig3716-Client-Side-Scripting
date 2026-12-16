@@ -3,6 +3,6 @@ DIG 3716 Fall 2026 Course Lab and Assignments
 * **Assignment 1:** Assignment 1 - [Live Demo](https://deborahvinc.github.io/dig3716-Client-Side-Scripting/Assignment_1/assignment_1.html)
   * You click the top left amazon button and it takes you to different pages
   * Used HTML and CSS
-* **Project 2:** JavaScript SkipCount and Capitalization – [Live Demo](https://deborahvinc.github.io/dig2500-interactive-design/project-2-javascript-skipcount-and-capitalization-demo/)
+* **Assignment 2:** Assignment 2 – [Live Demo](https://deborahvinc.github.io/dig3716-Client-Side-Scripting/Assignment_2/assignment_2.html)
   * You can do skip count, capitalization to uppercase or lowercase, and change styles with the corresponding buttons
   * Used HTML, CSS, and JavaScript
